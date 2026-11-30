@@ -1,0 +1,10 @@
+id = "bossbar"
+name = "BossBar"
+version = "0.3.0"
+authors = ["Penchev"]
+kyubu = "^1.6"
+sides = ["client"]
+description = "Boss health bars at the top of the screen, for any mod to use."
+
+[native]
+client = "bin/bossbar.dll"

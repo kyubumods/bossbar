@@ -1,0 +1,25 @@
+[options.length]
+type = "float"
+default = 2.5
+min = 1.0
+max = 6.0
+description = "How long the bar is against the game's own life bar: 1 is the same length."
+
+[options.name_size]
+type = "float"
+default = 0.6
+min = 0.2
+max = 2.0
+description = "The name's size against the banner that shows a region's name: 1 is the same size."
+
+[options.top_percent]
+type = "float"
+default = 2.0
+min = 0.0
+max = 50.0
+description = "How far from the top of the window the first bar sits, as a part of the window's height."
+
+[options.debug]
+type = "bool"
+default = false
+description = "Writes a note to the log when the first bar is shown. Only useful when something looks wrong."
